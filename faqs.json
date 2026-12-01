@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "category": "Billing",
+    "question": "Why was I billed twice for my monthly subscription?",
+    "answer": "Duplicate charges can occur if a payment retries after a timeout or if two workspaces share a billing method; check Billing History and contact support with both transaction IDs for a refund."
+  },
+  {
+    "id": 2,
+    "category": "Account & Auth",
+    "question": "How do I recover access if I forget my password or cannot sign in?",
+    "answer": "Click Forgot Password on the login screen to receive a reset link via email, and check your spam folder or authenticator app if two-factor authentication is enabled."
+  },
+  {
+    "id": 3,
+    "category": "Billing",
+    "question": "How do I dispute an unexpected or duplicate charge on my invoice?",
+    "answer": "Open Settings > Billing > Invoices, select the disputed charge, and submit a billing inquiry so our finance team can review and issue a credit or refund."
+  },
+  {
+    "id": 4,
+    "category": "Billing",
+    "question": "How can I cancel my subscription and will there be a cancellation fee?",
+    "answer": "You can cancel anytime in Settings > Billing > Plan with no cancellation penalty; your workspace stays active until the end of the current billing cycle."
+  },
+  {
+    "id": 5,
+    "category": "Billing",
+    "question": "How do I update my saved credit or debit card?",
+    "answer": "Go to Settings > Billing > Payment Methods, add your new card details, set it as the default payment method, and remove expired cards."
+  },
+  {
+    "id": 6,
+    "category": "Billing",
+    "question": "Where can I find and download GST or tax receipts for my payments?",
+    "answer": "Navigate to Settings > Billing > Invoices, click any paid statement, and download the PDF receipt containing your billing details and applicable tax breakdown."
+  },
+  {
+    "id": 7,
+    "category": "Billing",
+    "question": "Can I pause or downgrade my plan instead of cancelling completely?",
+    "answer": "Yes, you can switch to a lower tier or pause your subscription without extra charges from Settings > Billing > Change Plan before your next renewal date."
+  },
+  {
+    "id": 8,
+    "category": "Billing",
+    "question": "What happens if my card payment fails on renewal day?",
+    "answer": "We notify you by email and retry the charge over a short grace period; update your payment method in Billing settings to avoid service interruption."
+  },
+  {
+    "id": 9,
+    "category": "Billing",
+    "question": "How do I add my company name or tax ID to past and future invoices?",
+    "answer": "Enter your organization name and tax identification number under Settings > Billing > Billing Details so newly generated invoices include them automatically."
+  },
+  {
+    "id": 10,
+    "category": "Billing",
+    "question": "Do you offer annual billing discounts or refunds on unused time?",
+    "answer": "Annual plans offer a discounted rate compared to monthly billing, while refunds for unused periods follow our billing policy based on plan terms."
+  },
+  {
+    "id": 11,
+    "category": "Account & Auth",
+    "question": "How do I change the email address associated with my account?",
+    "answer": "Go to Profile > Account Security, enter your new email address, confirm your current password, and click the verification link sent to the new inbox."
+  },
+  {
+    "id": 12,
+    "category": "Account & Auth",
+    "question": "How do I enable two-factor authentication (2FA)?",
+    "answer": "Open Profile > Security > Two-Factor Authentication, scan the QR code with an authenticator app, and save your backup recovery codes in a safe place."
+  },
+  {
+    "id": 13,
+    "category": "Account & Auth",
+    "question": "How do I log out of all active sessions and devices?",
+    "answer": "Visit Profile > Security > Active Sessions and select Sign Out of All Devices to immediately revoke active browser and mobile sessions."
+  },
+  {
+    "id": 14,
+    "category": "Account & Auth",
+    "question": "What should I do if I do not receive the password reset or verification email?",
+    "answer": "Wait a few minutes, inspect spam or promotions folders, verify the email spelling, and ensure no-reply messages are not blocked by your email provider."
+  },
+  {
+    "id": 15,
+    "category": "Account & Auth",
+    "question": "Why is my account temporarily locked after repeated failed sign-in attempts?",
+    "answer": "Repeated incorrect login attempts trigger a temporary security lock to protect your account; wait for the cooldown window to expire or reset your password."
+  },
+  {
+    "id": 16,
+    "category": "Account & Auth",
+    "question": "How do I update my profile name, avatar, or time zone?",
+    "answer": "Open Profile > General Settings to edit your display name, profile photo, language, and preferred time zone, then click Save Changes."
+  },
+  {
+    "id": 17,
+    "category": "Account & Auth",
+    "question": "Can I sign in using single sign-on (SSO) with Google or my organization?",
+    "answer": "Yes, if your workspace has single sign-on enabled, choose the SSO option on the sign-in screen and authenticate with your approved identity provider."
+  },
+  {
+    "id": 18,
+    "category": "Account & Auth",
+    "question": "How do I permanently delete my account and personal data?",
+    "answer": "Go to Profile > Account Security > Delete Account, export any needed records first, and confirm deletion after reviewing data retention timelines."
+  },
+  {
+    "id": 19,
+    "category": "Account & Auth",
+    "question": "Why does two-factor authentication say my code is invalid or expired?",
+    "answer": "Authenticator codes refresh every 30 seconds; ensure your device clock is set to automatic network time and enter the current six-digit code."
+  },
+  {
+    "id": 20,
+    "category": "Account & Auth",
+    "question": "How do I transfer workspace ownership to another administrator?",
+    "answer": "Current workspace owners can go to Settings > Team > Ownership, select an eligible admin, and confirm the ownership transfer prompt."
+  },
+  {
+    "id": 21,
+    "category": "Shipping & Orders",
+    "question": "How can I check the status of my recent order?",
+    "answer": "Open Orders in your account dashboard to view real-time fulfillment status, item summaries, and shipment tracking links."
+  },
+  {
+    "id": 22,
+    "category": "Shipping & Orders",
+    "question": "Can I update or correct my shipping address after placing an order?",
+    "answer": "You can update the shipping address in Orders while the shipment is still pending dispatch; once handed over to the carrier, address changes may not be possible."
+  },
+  {
+    "id": 23,
+    "category": "Shipping & Orders",
+    "question": "Why has my shipment tracking status not updated for several days?",
+    "answer": "Carriers sometimes delay scan updates between transit hubs or customs checkpoints; if tracking stays unchanged for several days, contact support to check with the carrier."
+  },
+  {
+    "id": 24,
+    "category": "Shipping & Orders",
+    "question": "How do I change the delivery destination if I entered the wrong street or pin code?",
+    "answer": "Check your order details immediately and contact support or use the order edit option before dispatch to request a delivery address correction."
+  },
+  {
+    "id": 25,
+    "category": "Shipping & Orders",
+    "question": "How long does standard and express shipping usually take?",
+    "answer": "Delivery times vary by shipping method and destination, with estimated delivery windows displayed at checkout and in your order confirmation."
+  },
+  {
+    "id": 26,
+    "category": "Shipping & Orders",
+    "question": "How do I cancel an order before it ships?",
+    "answer": "Go to Orders, select the unshipped order, and click Cancel Order if the cancellation window is still open."
+  },
+  {
+    "id": 27,
+    "category": "Shipping & Orders",
+    "question": "What should I do if tracking says delivered but I have not received my parcel?",
+    "answer": "Check around your entrance, porch, or mailroom and ask household members or neighbors; if still missing after 24 hours, report it to support."
+  },
+  {
+    "id": 28,
+    "category": "Shipping & Orders",
+    "question": "What is your return or exchange policy for damaged or wrong items?",
+    "answer": "If you receive a damaged, defective, or incorrect item, start a return or replacement request from Orders with photos within the return window."
+  },
+  {
+    "id": 29,
+    "category": "Shipping & Orders",
+    "question": "Can I reschedule a delivery window with the courier?",
+    "answer": "Many courier tracking pages include delivery rescheduling or instructions options once a shipment is assigned to a local delivery route."
+  },
+  {
+    "id": 30,
+    "category": "Shipping & Orders",
+    "question": "Do you ship internationally and who pays import duties?",
+    "answer": "International shipping availability depends on destination region, and applicable customs duties or import taxes are shown or handled per shipping terms."
+  },
+  {
+    "id": 31,
+    "category": "Product Features",
+    "question": "How do I export projects, reports, or records as a CSV file?",
+    "answer": "Open the relevant list or report view, click Export or the options menu, and choose CSV to download your structured data."
+  },
+  {
+    "id": 32,
+    "category": "Product Features",
+    "question": "How do I invite team members and assign viewer or read-only permissions?",
+    "answer": "Go to Settings > Team > Invite Members, enter their email addresses, and select the Viewer or Read-Only role before sending invites."
+  },
+  {
+    "id": 33,
+    "category": "Product Features",
+    "question": "How do I disable or customize email notifications and digests?",
+    "answer": "Open Notification Preferences in your account settings and toggle off email alerts or digests for categories you do not want emailed."
+  },
+  {
+    "id": 34,
+    "category": "Product Features",
+    "question": "Can I organize items using tags, folders, or custom filters?",
+    "answer": "Yes, you can apply tags, group items into folders, and save filter views to quickly locate records across large workspaces."
+  },
+  {
+    "id": 35,
+    "category": "Product Features",
+    "question": "How can I download a full backup or export of my workspace data?",
+    "answer": "Administrators can open Settings > Workspace > Data Export to generate and download a CSV or archive export of workspace records."
+  },
+  {
+    "id": 36,
+    "category": "Product Features",
+    "question": "Does the platform support keyboard shortcuts for faster navigation?",
+    "answer": "Yes, press ? inside the app to view available keyboard shortcuts for search, quick creation, and navigation."
+  },
+  {
+    "id": 37,
+    "category": "Product Features",
+    "question": "What is the difference between Admin, Member, and Viewer roles?",
+    "answer": "Admins manage billing and team settings, Members create and edit content, and Viewers or read-only users can inspect items without modifying data."
+  },
+  {
+    "id": 38,
+    "category": "Product Features",
+    "question": "Can I share a read-only link with external stakeholders?",
+    "answer": "Where link sharing is enabled, open Share on an item and choose view-only access so external readers cannot edit content."
+  },
+  {
+    "id": 39,
+    "category": "Product Features",
+    "question": "How do I mute alerts for a specific project or thread?",
+    "answer": "Open the project or thread settings menu and select Mute Notifications to stop alerts from that specific item."
+  },
+  {
+    "id": 40,
+    "category": "Product Features",
+    "question": "Can I search across past items and archived entries?",
+    "answer": "Yes, use the top search bar and include archived items in your filter to find older entries by keyword or tag."
+  },
+  {
+    "id": 41,
+    "category": "Troubleshooting",
+    "question": "Why does the mobile app crash or close immediately on startup?",
+    "answer": "Force-close the app, ensure it is updated to the latest version in your app store, clear cached app data if needed, and restart your phone."
+  },
+  {
+    "id": 42,
+    "category": "Troubleshooting",
+    "question": "Why are pages loading slowly or failing to render in my browser?",
+    "answer": "Check your network connection, disable conflicting browser extensions or ad blockers, clear site cache, and try an incognito window."
+  },
+  {
+    "id": 43,
+    "category": "Troubleshooting",
+    "question": "What should I do if file uploads fail or get stuck?",
+    "answer": "Verify the file format and size limit, check your connection stability, and retry the upload in a current browser session."
+  },
+  {
+    "id": 44,
+    "category": "Troubleshooting",
+    "question": "The iOS or Android app quits right after opening—how do I fix it?",
+    "answer": "A corrupted cache or outdated app build often causes launch crashes; update the mobile app, restart your device, or reinstall if the issue persists."
+  },
+  {
+    "id": 45,
+    "category": "Troubleshooting",
+    "question": "Why are changes not syncing across my devices in real time?",
+    "answer": "Confirm you are signed into the same account on both devices, verify internet connectivity, and refresh the view to trigger a sync."
+  },
+  {
+    "id": 46,
+    "category": "Troubleshooting",
+    "question": "How do I clear browser cache and cookies for this site?",
+    "answer": "Open your browser's site settings or privacy settings, clear cached images, files, and cookies for the site, and sign back in."
+  },
+  {
+    "id": 47,
+    "category": "Troubleshooting",
+    "question": "Why do I see a permission denied error when opening a page?",
+    "answer": "You may lack access rights for that workspace or item; ask the owner or admin to grant access or switch to the account that was invited."
+  },
+  {
+    "id": 48,
+    "category": "Troubleshooting",
+    "question": "How do I check if there is an ongoing service outage?",
+    "answer": "Check our status page or support announcements for live incident updates and scheduled maintenance notices."
+  },
+  {
+    "id": 49,
+    "category": "Troubleshooting",
+    "question": "What information should I include when reporting a bug to support?",
+    "answer": "Include the steps to reproduce the issue, expected vs. actual behavior, timestamps, your device/browser version, and any error messages or screenshots."
+  },
+  {
+    "id": 50,
+    "category": "Troubleshooting",
+    "question": "Why did my exported file appear empty or missing columns?",
+    "answer": "Active filters may be hiding rows, or columns may be deselected in the view; clear restrictive filters and verify column selection before exporting."
+  }
+]
